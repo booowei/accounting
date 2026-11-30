@@ -2,8 +2,6 @@
 
 單一 `index.html` 的互動網頁,CSS 與 JavaScript 皆內嵌,部署於 GitHub Pages。
 
-網址:`https://<帳號>.github.io/<repo 名稱>/`(請自行填入)
-
 ---
 
 ## 一、規格書
